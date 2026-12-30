@@ -2,11 +2,8 @@
 
 The calendar associated with Milutin Milanković and the 1923 Orthodox congress uses a 900-year cycle. Churches can use revised fixed feast dates and a separate Paschal computation. This distinction matters when reconstructing a liturgical record.
 
-The InfiltratorOS calendar resource `revised-julian` implements the [Revised Julian Calendar reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS calendar resource `revised-julian` implements the rules in the [Revised Julian Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify

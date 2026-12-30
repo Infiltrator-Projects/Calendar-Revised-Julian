@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `68b196785a55`. See the [current build and test](../README.md#build-and-test).
+
 # Revised Julian Calendar — copy validation
 
 ## Completed checks

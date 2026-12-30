@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `68b196785a55`. See the [current packaging](../README.md#packaging).
+
 # Revised Julian Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-revised-julian`.

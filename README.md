@@ -23,3 +23,7 @@ The portable resource is `build/Revised Julian Calendar.so`. Use `make deb` in a
 ## Model boundary
 
 The 900-year cycle repeats the leap pattern. A weekday comparison needs the cycle length modulo seven as well. No ecclesiastical or national cutover is applied.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Revised Julian.so` and `/System/Resources/Manuals/Calendars/Revised Julian.pdf`. The package identifier remains `calendar-revised-julian`.
